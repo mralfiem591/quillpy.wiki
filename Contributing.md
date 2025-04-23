@@ -2,10 +2,6 @@
 
 Thank you for your interest in contributing to **QuillPy**! We welcome contributions to improve and expand the project. Please take a moment to read through these guidelines before getting started.
 
-## Code of Conduct
-
-By participating, you agree to abide by our [Code of Conduct](link-to-code-of-conduct). This ensures a welcoming and inclusive environment for everyone.
-
 ## Getting Started
 
 1. **Fork the Repository**: Fork the project to your GitHub account.
