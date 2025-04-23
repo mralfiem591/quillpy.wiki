@@ -11,16 +11,6 @@
 
 Check out the [Features](Features) page for a detailed breakdown!
 
----
-
-## 🚀 **Getting Started**
-Ready to dive in? The [Getting Started](Getting-Started) page will guide you through:
-1. Installing **quillpy**.
-2. Making your first file in **QuillPy**
-3. Opening files in **QuillPy**
-
----
-
 ## 🛠️ **Contributing**
 We welcome contributions to improve **quillpy**! Visit the [Contributing Guidelines](Contributing) page to learn how you can:
 - Report issues or bugs.
