@@ -4,6 +4,7 @@
 # Wiki
 - [Home](home)
 - [Getting Started](Getting-Started)
+- [Features](Features)
 - [Contributing Guidelines](Contributing)
 - [FAQ](FAQ)
 - [Roadmap](Roadmap)
